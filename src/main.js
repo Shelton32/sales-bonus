@@ -93,10 +93,8 @@ function analyzeSalesData(data, options) {
 
             const cost = product.purchase_price * item.quantity;
             const revenue = calculateRevenue(item, product);
-            const profit = revenue - cost;
-
+            const profit = revenue - cost;//
             seller.profit += profit;
-
             if (seller.products_sold[item.sku] === undefined) {
                 seller.products_sold[item.sku] = 0;
             }
